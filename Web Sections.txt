@@ -1,0 +1,8 @@
+1. Navigation Menu
+2. Hero Section 
+3. Content & Product Section
+4. Brands & Sponsers Section
+5. News & Article Section
+6. Blogs Section
+7. Gallery Section
+8. Footer

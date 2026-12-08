@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Media</title>
+    </head>
+    <body>
+        <h1>Media in HTML</h1>
+        <h2>Audio</h2>
+        <audio src="../Media/Champions.mp3.mpeg" loop 
+        autoplay muted controls></audio>
+        <!-- 
+        <audio>- for audio
+        attributes:::
+        loop - loops the audio files
+        autopaly - autoplays when it is loaded in the browser
+        muted - muted by default
+        controls - provides  
+        -->
+        <h2>Video</h2>
+        <video src="../Media/House-Of-Dirt-SnapYT.App.mp4" controls 
+        loop autoplay muted width="200px" preload="auto"></video>
+        <video src="../Media/House-Of-Dirt-SnapYT.App.mp4" controls 
+        loop autoplay muted width="200px" preload="metadata"></video>
+        <video src="../Media/House-Of-Dirt-SnapYT.App.mp4" controls 
+        loop autoplay muted width="200px" preload="none"></video>
+        
+        <!-- 
+        for video and audio attribute::
+        Preload:
+        auto -  browser downloads all  media 
+        meta - browser only downloads size, dimensions, metadata of file
+        none - browser downloads media only when user clicks the media/file
+        -->
+
+        <h2>iFrame</h2>
+        <h3>Google Map</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2287.569063668487!2d85.33132840239595!3d27.706167143909482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a00bd8d7c1%3A0xe01225b704668023!2sLord%20Buddha%20Education%20Foundation-%20LBEF%20College%20(The%20First%20IT%20College%20of%20Nepal)!5e0!3m2!1sen!2snp!4v1796260862778!5m2!1sen!2snp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        <h3>YouTube Video</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Cn2yL2AwWdA?si=lEmNIxxDNTwcwZ-D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3>Website</h3>
+        <iframe src="https://www.lbef.org/" frameborder="0" width="500px" height="400px"></iframe>
+    </body>
+</html>
